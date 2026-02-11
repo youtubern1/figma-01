@@ -1,0 +1,142 @@
+.order {
+  width: 250px;
+  background: #ffffff;
+  border-left: 1px solid #e5e7eb;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 80px);
+  margin-right: 60px;
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.order-header h3 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.clear-btn {
+  background: none;
+  border: none;
+  color: #ef4444;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.order-items {
+  flex: 1;
+  overflow-y: auto;
+  margin-bottom: 20px;
+}
+
+.order-item {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.item-image {
+  width: 55px;
+  height: 55px;
+  background: #e5e7eb;
+  border-radius: 10px;
+}
+
+.item-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.item-name {
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.item-price {
+  font-size: 13px;
+  color: #10b981;
+}
+
+.promo-section {
+  margin-bottom: 20px;
+}
+
+.promo-section p {
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.promo-btn {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #6366f1;
+  background: transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #6366f1;
+}
+
+.summary {
+  border-top: 1px solid #e5e7eb;
+  padding-top: 14px;
+  margin-bottom: 20px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.summary-row.total {
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.payment-section {
+  margin-top: auto;
+}
+
+.payment-title {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.payment-methods {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.method-btn {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #d1d5db;
+  background: #f9fafb;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.pay-btn {
+  width: 100%;
+  padding: 10px;
+  background: #6366f1;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.pay-btn:hover {
+  background: #4f46e5;
+}

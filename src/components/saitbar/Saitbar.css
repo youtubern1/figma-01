@@ -1,0 +1,28 @@
+.sa-icon{
+    display: flex;
+    flex-direction: column;
+    width: 100px;
+    height: 1200px;
+    align-items: center;
+    justify-content: space-between;
+    margin: 80px;
+    border: 1px solid black;
+}
+.icon{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.p-1{
+    width: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    border-radius: 8px;
+    font-size: 25px;
+    height: 50px;
+    background-color: blue;
+    text-align: center;
+    
+}

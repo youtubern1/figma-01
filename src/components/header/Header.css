@@ -1,0 +1,13 @@
+.header-search{
+    width: 800px;
+    border-radius: 6px;
+    padding: 10px;
+   
+    height: 30px;
+
+}
+.header-boss{
+    display: flex;
+    justify-content: space-between;
+    width: 800px;
+}

@@ -1,0 +1,31 @@
+.banner-1-pro{
+    width: 200px;
+    height: 240px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    gap: 20px;
+   
+    align-items: center;
+    background-color: rgb(238, 244, 250);
+}
+.banner-1{
+    width: 160px;
+ 
+    border-radius: 8px;
+    height: 100px;
+    background-color: rgb(129, 140, 150);
+}
+.banner-boss{
+ margin-bottom: 80px;
+ padding-left: 10px;
+    display: flex;
+    justify-content: space-between;
+   
+    width: 820px;
+}
+.pro-h3{
+    padding-left: 10px;
+    font-size: 25px;
+}
